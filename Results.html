@@ -1,0 +1,27 @@
+{{ block title }}Round Result{{ endblock }}
+{{ block content }}
+<p class="text-muted">Round {{ player.round_number }} of {{ C.NUM_ROUNDS }} — {{ scenario.title }}</p>
+<p>You selected <strong>Plan {{ player.choice }}</strong>.</p>
+<table class="table table-bordered">
+    <tbody>
+        {{ if player.frame == 'gain' }}
+        <tr><th>Projects continued</th><td>{{ player.projects_continued }} of {{ C.TOTAL_PROJECTS }}</td></tr>
+        {{ else }}
+        <tr><th>Projects discontinued</th><td>{{ player.projects_discontinued }} of {{ C.TOTAL_PROJECTS }}</td></tr>
+        {{ endif }}
+        <tr><th>Points this round</th><td>{{ player.payoff }}</td></tr>
+        <tr><th>Total points so far</th><td>{{ total_points }}</td></tr>
+    </tbody>
+</table>
+{{ if player.choice == 'B' }}
+<p>The computer randomly determined this outcome using the probabilities stated in Plan B.</p>
+{{ else }}
+<p>This is the certain outcome of Plan A.</p>
+{{ endif }}
+{{ if is_last_round }}
+<p>You have completed all decisions. Click Next to continue to the short questionnaire.</p>
+{{ else }}
+<p>The next round describes a new, independent situation.</p>
+{{ endif }}
+{{ next_button }}
+{{ endblock }}

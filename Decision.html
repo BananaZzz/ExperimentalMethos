@@ -1,0 +1,23 @@
+{{ block title }}Choose Your Plan{{ endblock }}
+{{ block content }}
+<p class="text-muted">Round {{ player.round_number }} of {{ C.NUM_ROUNDS }}</p>
+<h4>{{ scenario.title }}</h4>
+<p>{{ scenario.context }}</p>
+<p>A budget cut puts all six projects at risk. The six projects are identical in cost and expected return. Assume there are no consequences beyond the project outcomes shown.</p>
+<p>Please choose one of the following plans.</p>
+<div class="card mb-3">
+    <div class="card-body">
+        <h4 class="card-title">Plan A</h4>
+        <p class="card-text">{{ plan_a_text }}</p>
+    </div>
+</div>
+<div class="card mb-4">
+    <div class="card-body">
+        <h4 class="card-title">Plan B</h4>
+        <p class="card-text">{{ plan_b_text }}</p>
+    </div>
+</div>
+{{ formfields }}
+<p>Please confirm your choice by clicking Next. You cannot change your decision after submitting it.</p>
+{{ next_button }}
+{{ endblock }}

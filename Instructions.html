@@ -1,0 +1,15 @@
+{{ block title }}Investment Decisions{{ endblock }}
+{{ block content }}
+<p>Welcome, and thank you for participating.</p>
+<h4>Your task</h4>
+<p>You will make one decision in each of {{ C.NUM_ROUNDS }} rounds. Each round describes a separate business situation. Imagine you are part of the management team of the company described.</p>
+<p>In every situation, a budget cut puts six investment projects at risk. Within that situation, all six projects are identical in cost and expected return.</p>
+<p>You must choose one of two plans. Assume that the plans have no consequences beyond the project outcomes shown. Your decision affects only that round. You cannot return to change a submitted decision.</p>
+<h4>Points and feedback</h4>
+<p>Each project that is continued earns you {{ C.POINTS_PER_PROJECT }} points. Projects that are discontinued earn no points.</p>
+<p>If your selected plan involves chance, the computer will randomly determine the outcome using the probabilities stated in that plan. Each round uses a separate draw; previous outcomes do not change the probabilities.</p>
+<p>After each decision, you will see the outcome and your points. Points from all {{ C.NUM_ROUNDS }} rounds are added together.</p>
+<p><strong>Points are for this task only and will not be exchanged for money.</strong></p>
+<p>After the final round, you will complete a short optional questionnaire and see your overall result.</p>
+{{ next_button }}
+{{ endblock }}
